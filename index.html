@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniOS - Web Operating System</title>
+    <link rel="stylesheet" href="css/desktop.css">
+    <link rel="stylesheet" href="css/window-manager.css">
+    <link rel="stylesheet" href="css/applications.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:wght@400;700&family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Boot Screen -->
+    <div id="boot-screen" class="boot-screen">
+        <div class="boot-content">
+            <div class="boot-logo">
+                <i class="fas fa-desktop"></i>
+                <h1>MiniOS</h1>
+            </div>
+            <div class="boot-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <p class="boot-text">Initializing system...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Desktop Environment -->
+    <div id="desktop" class="desktop hidden">
+        <!-- Desktop Background -->
+        <div class="desktop-background"></div>
+        
+        <!-- Desktop Icons -->
+        <div class="desktop-icons">
+            <div class="desktop-icon" data-app="file-manager">
+                <i class="fas fa-folder"></i>
+                <span>File Manager</span>
+            </div>
+            <div class="desktop-icon" data-app="text-editor">
+                <i class="fas fa-file-text"></i>
+                <span>Text Editor</span>
+            </div>
+            <div class="desktop-icon" data-app="calculator">
+                <i class="fas fa-calculator"></i>
+                <span>Calculator</span>
+            </div>
+            <div class="desktop-icon" data-app="terminal">
+                <i class="fas fa-terminal"></i>
+                <span>Terminal</span>
+            </div>
+            <div class="desktop-icon" data-app="browser">
+                <i class="fas fa-globe"></i>
+                <span>Browser</span>
+            </div>
+            <div class="desktop-icon" data-app="music-player">
+                <i class="fas fa-music"></i>
+                <span>Music Player</span>
+            </div>
+        </div>
+
+        <!-- Windows Container -->
+        <div id="windows-container" class="windows-container"></div>
+
+        <!-- Taskbar -->
+        <div class="taskbar">
+            <div class="taskbar-left">
+                <button class="start-button" id="start-button">
+                    <i class="fas fa-th"></i>
+                    <span>Menu</span>
+                </button>
+                <div class="taskbar-apps" id="taskbar-apps"></div>
+            </div>
+            <div class="taskbar-right">
+                <div class="system-tray">
+                    <div class="clock" id="clock">00:00</div>
+                    <div class="system-info">
+                        <i class="fas fa-wifi"></i>
+                        <i class="fas fa-volume-up"></i>
+                        <i class="fas fa-battery-full"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Start Menu -->
+        <div id="start-menu" class="start-menu hidden">
+            <div class="start-menu-header">
+                <h3>Applications</h3>
+            </div>
+            <div class="start-menu-apps">
+                <div class="start-menu-item" data-app="file-manager">
+                    <i class="fas fa-folder"></i>
+                    <span>File Manager</span>
+                </div>
+                <div class="start-menu-item" data-app="text-editor">
+                    <i class="fas fa-file-text"></i>
+                    <span>Text Editor</span>
+                </div>
+                <div class="start-menu-item" data-app="calculator">
+                    <i class="fas fa-calculator"></i>
+                    <span>Calculator</span>
+                </div>
+                <div class="start-menu-item" data-app="terminal">
+                    <i class="fas fa-terminal"></i>
+                    <span>Terminal</span>
+                </div>
+                <div class="start-menu-item" data-app="browser">
+                    <i class="fas fa-globe"></i>
+                    <span>Browser</span>
+                </div>
+                <div class="start-menu-item" data-app="music-player">
+                    <i class="fas fa-music"></i>
+                    <span>Music Player</span>
+                </div>
+            </div>
+            <div class="start-menu-footer">
+                <div class="start-menu-item" id="shutdown-btn">
+                    <i class="fas fa-power-off"></i>
+                    <span>Shutdown</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Scripts -->
+    <script src="js/core/event-bus.js"></script>
+    <script src="js/core/dom-cache.js"></script>
+    <script src="js/core/context-menu.js"></script>
+    <script src="js/core/file-system.js"></script>
+    <script src="js/core/window-manager.js"></script>
+    <script src="js/core/app-manager.js"></script>
+    <script src="js/core/modal.js"></script>
+    <script src="js/core/desktop.js"></script>
+    <script src="js/apps/file-manager.js"></script>
+    <script src="js/apps/text-editor.js"></script>
+    <script src="js/apps/calculator.js"></script>
+    <script src="js/apps/terminal/commands.js"></script>
+    <script src="js/apps/terminal/terminal.js"></script>
+    <script src="js/apps/browser/browser.js"></script>
+    <script src="js/apps/music-player.js"></script>
+</body>
+</html>

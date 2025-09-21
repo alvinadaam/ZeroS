@@ -1,0 +1,526 @@
+/* Theme System */
+
+:root {
+    /* Dark Theme (Default) */
+    --primary-bg: #1a1a1a;
+    --secondary-bg: #2d2d2d;
+    --tertiary-bg: #333333;
+    --accent-color: #00ff41;
+    --accent-hover: #00cc33;
+    --text-primary: #ffffff;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+    --text-muted: rgba(255, 255, 255, 0.5);
+    --border-color: rgba(0, 255, 65, 0.3);
+    --border-hover: rgba(0, 255, 65, 0.4);
+    --shadow-color: rgba(0, 0, 0, 0.4);
+    --success-color: #4ecdc4;
+    --warning-color: #ffaa00;
+    --error-color: #ff6b6b;
+    --info-color: #54a0ff;
+}
+
+/* Matrix Theme */
+.theme-matrix {
+    --primary-bg: #000000;
+    --secondary-bg: #0a0a0a;
+    --tertiary-bg: #111111;
+    --accent-color: #00ff41;
+    --accent-hover: #00cc33;
+    --text-primary: #00ff41;
+    --text-secondary: rgba(0, 255, 65, 0.8);
+    --text-muted: rgba(0, 255, 65, 0.6);
+    --border-color: rgba(0, 255, 65, 0.4);
+    --border-hover: rgba(0, 255, 65, 0.6);
+    --shadow-color: rgba(0, 255, 65, 0.2);
+}
+
+.theme-matrix .desktop-background {
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(0, 255, 65, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(0, 255, 65, 0.1) 0%, transparent 50%),
+        linear-gradient(135deg, #000000 0%, #0a0a0a 50%, #111111 100%);
+}
+
+.theme-matrix .desktop-background::before {
+    background-image: 
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 1px,
+            rgba(0, 255, 65, 0.05) 1px,
+            rgba(0, 255, 65, 0.05) 2px
+        );
+}
+
+/* Retro Theme */
+.theme-retro {
+    --primary-bg: #2d1b69;
+    --secondary-bg: #1a0e3d;
+    --tertiary-bg: #3d2a7a;
+    --accent-color: #ff00ff;
+    --accent-hover: #cc00cc;
+    --text-primary: #ffffff;
+    --text-secondary: rgba(255, 255, 255, 0.8);
+    --text-muted: rgba(255, 255, 255, 0.6);
+    --border-color: rgba(255, 0, 255, 0.4);
+    --border-hover: rgba(255, 0, 255, 0.6);
+    --shadow-color: rgba(255, 0, 255, 0.2);
+    --success-color: #00ffff;
+    --warning-color: #ffff00;
+    --error-color: #ff0080;
+    --info-color: #0080ff;
+}
+
+.theme-retro .desktop-background {
+    background: 
+        radial-gradient(circle at 30% 70%, rgba(255, 0, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 30%, rgba(0, 255, 255, 0.05) 0%, transparent 50%),
+        linear-gradient(135deg, #2d1b69 0%, #1a0e3d 50%, #3d2a7a 100%);
+}
+
+/* Ubuntu Theme */
+.theme-ubuntu {
+    --primary-bg: #2c001e;
+    --secondary-bg: #5e2750;
+    --tertiary-bg: #77216f;
+    --accent-color: #e95420;
+    --accent-hover: #d44414;
+    --text-primary: #ffffff;
+    --text-secondary: rgba(255, 255, 255, 0.8);
+    --text-muted: rgba(255, 255, 255, 0.6);
+    --border-color: rgba(233, 84, 32, 0.4);
+    --border-hover: rgba(233, 84, 32, 0.6);
+    --shadow-color: rgba(233, 84, 32, 0.2);
+    --success-color: #38a169;
+    --warning-color: #d69e2e;
+    --error-color: #e53e3e;
+    --info-color: #3182ce;
+}
+
+.theme-ubuntu .desktop-background {
+    background: 
+        radial-gradient(circle at 25% 75%, rgba(233, 84, 32, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 25%, rgba(119, 33, 111, 0.1) 0%, transparent 50%),
+        linear-gradient(135deg, #2c001e 0%, #5e2750 50%, #77216f 100%);
+}
+
+/* Terminal Green Theme */
+.theme-terminal {
+    --primary-bg: #001100;
+    --secondary-bg: #002200;
+    --tertiary-bg: #003300;
+    --accent-color: #00ff00;
+    --accent-hover: #00cc00;
+    --text-primary: #00ff00;
+    --text-secondary: rgba(0, 255, 0, 0.8);
+    --text-muted: rgba(0, 255, 0, 0.6);
+    --border-color: rgba(0, 255, 0, 0.4);
+    --border-hover: rgba(0, 255, 0, 0.6);
+    --shadow-color: rgba(0, 255, 0, 0.2);
+    --success-color: #00ff88;
+    --warning-color: #ffff00;
+    --error-color: #ff4444;
+    --info-color: #0088ff;
+}
+
+.theme-terminal .desktop-background {
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(0, 255, 0, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(0, 255, 0, 0.04) 0%, transparent 50%),
+        linear-gradient(135deg, #001100 0%, #002200 50%, #003300 100%);
+}
+
+.theme-terminal .desktop-background::before {
+    background-image: 
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 2px,
+            rgba(0, 255, 0, 0.03) 2px,
+            rgba(0, 255, 0, 0.03) 4px
+        );
+}
+
+/* Blue Theme */
+.theme-blue {
+    --primary-bg: #0a1628;
+    --secondary-bg: #1a202c;
+    --tertiary-bg: #2d3748;
+    --accent-color: #3182ce;
+    --accent-hover: #2c5aa0;
+    --text-primary: #ffffff;
+    --text-secondary: rgba(255, 255, 255, 0.8);
+    --text-muted: rgba(255, 255, 255, 0.6);
+    --border-color: rgba(49, 130, 206, 0.4);
+    --border-hover: rgba(49, 130, 206, 0.6);
+    --shadow-color: rgba(49, 130, 206, 0.2);
+    --success-color: #38a169;
+    --warning-color: #d69e2e;
+    --error-color: #e53e3e;
+    --info-color: #63b3ed;
+}
+
+.theme-blue .desktop-background {
+    background: 
+        radial-gradient(circle at 30% 70%, rgba(49, 130, 206, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 30%, rgba(99, 179, 237, 0.05) 0%, transparent 50%),
+        linear-gradient(135deg, #0a1628 0%, #1a202c 50%, #2d3748 100%);
+}
+
+/* Theme Selector */
+.theme-selector {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 5000;
+    background: var(--secondary-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 8px 32px var(--shadow-color);
+    backdrop-filter: blur(10px);
+    min-width: 200px;
+}
+
+.theme-selector.hidden {
+    display: none;
+}
+
+.theme-selector-title {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.theme-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 5px;
+    color: var(--text-secondary);
+}
+
+.theme-option:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-primary);
+}
+
+.theme-option.active {
+    background: var(--accent-color);
+    color: var(--primary-bg);
+}
+
+.theme-preview {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    border: 2px solid var(--border-color);
+}
+
+.theme-preview.matrix {
+    background: linear-gradient(135deg, #000000 0%, #00ff41 100%);
+}
+
+.theme-preview.retro {
+    background: linear-gradient(135deg, #2d1b69 0%, #ff00ff 100%);
+}
+
+.theme-preview.ubuntu {
+    background: linear-gradient(135deg, #2c001e 0%, #e95420 100%);
+}
+
+.theme-preview.terminal {
+    background: linear-gradient(135deg, #001100 0%, #00ff00 100%);
+}
+
+.theme-preview.blue {
+    background: linear-gradient(135deg, #0a1628 0%, #3182ce 100%);
+}
+
+.theme-preview.dark {
+    background: linear-gradient(135deg, #1a1a1a 0%, #00ff41 100%);
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    background: var(--secondary-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    color: var(--accent-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: all 0.2s ease;
+    z-index: 4000;
+    box-shadow: 0 4px 16px var(--shadow-color);
+}
+
+.theme-toggle:hover {
+    background: var(--accent-color);
+    color: var(--primary-bg);
+    transform: scale(1.05);
+}
+
+/* Animations for theme transitions */
+.theme-transition {
+    transition: all 0.3s ease;
+}
+
+.theme-transition * {
+    transition: all 0.3s ease;
+}
+
+/* Custom properties for dynamic theming */
+.desktop {
+    background: var(--primary-bg);
+    color: var(--text-primary);
+}
+
+.window {
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, var(--primary-bg) 100%);
+    border-color: var(--border-color);
+}
+
+.window.focused {
+    border-color: var(--accent-color);
+}
+
+.window-header {
+    background: linear-gradient(135deg, var(--tertiary-bg) 0%, var(--secondary-bg) 100%);
+}
+
+.window.focused .window-header {
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-hover) 100%);
+}
+
+.taskbar {
+    background: linear-gradient(180deg, var(--secondary-bg) 0%, var(--primary-bg) 100%);
+    border-top-color: var(--border-color);
+}
+
+.start-button {
+    background: linear-gradient(135deg, var(--tertiary-bg) 0%, var(--secondary-bg) 100%);
+    border-color: var(--border-color);
+    color: var(--accent-color);
+}
+
+.start-button:hover {
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-hover) 100%);
+    color: var(--primary-bg);
+}
+
+.start-menu {
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, var(--primary-bg) 100%);
+    border-color: var(--border-color);
+}
+
+.start-menu-header {
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-hover) 100%);
+    color: var(--primary-bg);
+}
+
+.clock {
+    color: var(--accent-color);
+}
+
+/* Custom Modal Dialogs */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    backdrop-filter: blur(5px);
+}
+
+.modal-dialog {
+    background: linear-gradient(135deg, var(--secondary-bg) 0%, var(--primary-bg) 100%);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+    min-width: 400px;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow: hidden;
+    animation: modalSlideIn 0.3s ease-out;
+}
+
+.modal-header {
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-hover) 100%);
+    color: var(--primary-bg);
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.modal-content {
+    padding: 20px;
+    color: var(--text-primary);
+}
+
+.modal-footer {
+    padding: 15px 20px;
+    background: rgba(0, 0, 0, 0.2);
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.modal-input {
+    width: 100%;
+    padding: 10px 12px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: var(--text-primary);
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.modal-input:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(0, 255, 65, 0.2);
+}
+
+.modal-button {
+    padding: 8px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    min-width: 80px;
+}
+
+.modal-button.primary {
+    background: var(--accent-color);
+    color: var(--primary-bg);
+    border-color: var(--accent-color);
+}
+
+.modal-button.primary:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+}
+
+.modal-button.secondary {
+    background: var(--tertiary-bg);
+    color: var(--text-primary);
+}
+
+.modal-button.secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.modal-button.danger {
+    background: #ff6b6b;
+    color: white;
+    border-color: #ff6b6b;
+}
+
+.modal-button.danger:hover {
+    background: #ff5252;
+    border-color: #ff5252;
+}
+
+@keyframes modalSlideIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* File picker styles */
+.file-picker-list {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.2);
+    margin-bottom: 15px;
+}
+
+.file-picker-item {
+    padding: 10px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.2s ease;
+}
+
+.file-picker-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.file-picker-item.selected {
+    background: var(--accent-color);
+    color: var(--primary-bg);
+}
+
+.file-picker-item:last-child {
+    border-bottom: none;
+}
+
+.file-picker-icon {
+    width: 20px;
+    text-align: center;
+    color: var(--accent-color);
+}
+
+.file-picker-item.selected .file-picker-icon {
+    color: var(--primary-bg);
+}
+
+/* Responsive theme adjustments */
+@media (max-width: 768px) {
+    .theme-selector {
+        top: 10px;
+        right: 10px;
+        min-width: 180px;
+        padding: 12px;
+    }
+    
+    .theme-toggle {
+        top: 10px;
+        right: 10px;
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+    
+    .modal-dialog {
+        min-width: 300px;
+        margin: 20px;
+    }
+}

@@ -1,0 +1,792 @@
+/* Application-Specific Styles */
+
+/* File Manager */
+.file-manager {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--primary-bg);
+}
+
+.file-manager-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.address-bar {
+    flex: 1;
+    padding: 6px 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    color: #ffffff;
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 0.85rem;
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+}
+
+.address-bar:focus {
+    outline: none;
+    border-color: #00ff41;
+    box-shadow: 0 0 0 2px rgba(0, 255, 65, 0.2);
+}
+
+.breadcrumb-nav {
+    padding: 8px 15px;
+    background: rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+}
+
+.breadcrumb-item {
+    color: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.breadcrumb-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.breadcrumb-item.active {
+    color: var(--accent-color);
+    font-weight: 500;
+}
+
+.breadcrumb-separator {
+    color: rgba(255, 255, 255, 0.4);
+    margin: 0 2px;
+}
+
+.file-manager-content {
+    flex: 1;
+    display: flex;
+}
+
+.file-sidebar {
+    width: 220px;
+    background: rgba(0, 0, 0, 0.3);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.sidebar-section {
+    margin-bottom: 20px;
+}
+
+.sidebar-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent-color);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sidebar-item {
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 3px;
+    transition: all 0.2s ease;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.sidebar-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    transform: translateX(2px);
+}
+
+.sidebar-item.active {
+    background: var(--accent-color);
+    color: var(--primary-bg);
+    font-weight: 500;
+}
+
+.sidebar-item i {
+    width: 16px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.file-list {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.file-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+.file-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid transparent;
+}
+
+.file-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.file-item.selected {
+    background: var(--accent-color);
+    color: var(--primary-bg);
+    border-color: var(--accent-color);
+    box-shadow: 0 4px 16px rgba(0, 255, 65, 0.3);
+    border-color: #00ff41;
+}
+
+.file-icon {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+    color: var(--accent-color);
+    transition: all 0.2s ease;
+}
+
+.file-item:hover .file-icon {
+    transform: scale(1.1);
+}
+
+.file-icon.folder {
+    color: #ffd700;
+}
+
+.file-icon.image {
+    color: #ff6b6b;
+}
+
+.file-icon.document {
+    color: #4ecdc4;
+}
+
+.file-icon.audio {
+    color: #ff9ff3;
+}
+
+.file-icon.video {
+    color: #54a0ff;
+}
+
+.file-name {
+    font-size: 0.75rem;
+    text-align: center;
+    word-break: break-word;
+    max-width: 100%;
+}
+
+/* Text Editor */
+.text-editor {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.text-editor-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    flex-wrap: wrap;
+}
+
+.editor-content {
+    flex: 1;
+    position: relative;
+}
+
+.editor-textarea {
+    width: 100%;
+    height: 100%;
+    background: #0f0f0f;
+    color: #ffffff;
+    border: none;
+    padding: 15px;
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    resize: none;
+    outline: none;
+}
+
+.editor-textarea:focus {
+    background: #111111;
+}
+
+.line-numbers {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 50px;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px 5px;
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+    user-select: none;
+    pointer-events: none;
+}
+
+.editor-with-numbers .editor-textarea {
+    padding-left: 65px;
+}
+
+/* Calculator */
+.calculator {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.calc-display {
+    width: 100%;
+    height: 60px;
+    background: #0f0f0f;
+    border: 1px solid rgba(0, 255, 65, 0.3);
+    border-radius: 6px;
+    padding: 0 15px;
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 1.5rem;
+    color: #00ff41;
+    text-align: right;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.calc-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.calc-button {
+    height: 50px;
+    background: linear-gradient(135deg, #333 0%, #2d2d2d 100%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calc-button:hover {
+    background: linear-gradient(135deg, #444 0%, #333 100%);
+    border-color: rgba(0, 255, 65, 0.4);
+    transform: translateY(-1px);
+}
+
+.calc-button:active {
+    transform: translateY(0);
+}
+
+.calc-button.operator {
+    background: linear-gradient(135deg, #00ff41 0%, #00cc33 100%);
+    color: #000;
+}
+
+.calc-button.operator:hover {
+    background: linear-gradient(135deg, #00cc33 0%, #00aa2a 100%);
+}
+
+.calc-button.equals {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+    color: #fff;
+}
+
+.calc-button.equals:hover {
+    background: linear-gradient(135deg, #ee5a52 0%, #dd4b42 100%);
+}
+
+.calc-button.clear {
+    background: linear-gradient(135deg, #ffaa00 0%, #ff9500 100%);
+    color: #000;
+}
+
+.calc-button.clear:hover {
+    background: linear-gradient(135deg, #ff9500 0%, #ff8000 100%);
+}
+
+/* Terminal */
+.terminal {
+    background: #000000;
+    color: #00ff41;
+    font-family: 'Ubuntu Mono', monospace;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Enable text selection in terminal output */
+.terminal-output {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+}
+
+.terminal-line {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+}
+
+.terminal-prompt-line {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+}
+
+.terminal-prompt {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+}
+
+/* Ensure all terminal content is selectable */
+.terminal * {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+}
+
+.terminal-output {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.terminal-line {
+    margin-bottom: 2px;
+    word-wrap: break-word;
+}
+
+.terminal-prompt {
+    color: #00ff41;
+}
+
+.terminal-command {
+    color: #ffffff;
+}
+
+.terminal-error {
+    color: #ff6b6b;
+}
+
+.terminal-success {
+    color: #4ecdc4;
+}
+
+.terminal-input-line {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.terminal-prompt-text {
+    color: #00ff41;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.terminal-input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.terminal-cursor {
+    display: inline-block;
+    width: 8px;
+    height: 1.2em;
+    background: #00ff41;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+/* Browser */
+.browser {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.browser-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.browser-nav-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.nav-button {
+    width: 32px;
+    height: 32px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+    background: rgba(0, 255, 65, 0.2);
+    border-color: rgba(0, 255, 65, 0.4);
+    color: #00ff41;
+}
+
+.nav-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.url-bar {
+    flex: 1;
+    padding: 8px 12px;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    color: #ffffff;
+    font-size: 0.9rem;
+}
+
+.url-bar:focus {
+    outline: none;
+    border-color: #00ff41;
+    box-shadow: 0 0 0 2px rgba(0, 255, 65, 0.2);
+}
+
+.browser-content {
+    flex: 1;
+    background: #ffffff;
+    position: relative;
+}
+
+.browser-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.browser-loading {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #00ff41;
+    font-size: 1.2rem;
+}
+
+/* Music Player */
+.music-player {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 20px;
+}
+
+.player-display {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.album-art {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(135deg, #333 0%, #2d2d2d 100%);
+    border: 2px solid rgba(0, 255, 65, 0.3);
+    border-radius: 10px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: #00ff41;
+}
+
+.track-info {
+    margin-bottom: 15px;
+}
+
+.track-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.track-artist {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.progress-container {
+    margin-bottom: 20px;
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #00ff41, #00cc33);
+    border-radius: 3px;
+    width: 0%;
+    transition: width 0.1s ease;
+}
+
+.time-display {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.player-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.control-button {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #333 0%, #2d2d2d 100%);
+    border: 1px solid rgba(0, 255, 65, 0.3);
+    border-radius: 50%;
+    color: #00ff41;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: all 0.2s ease;
+}
+
+.control-button:hover {
+    background: linear-gradient(135deg, #00ff41 0%, #00cc33 100%);
+    color: #000;
+    transform: scale(1.05);
+}
+
+.control-button.play-pause {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+}
+
+.volume-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.volume-slider {
+    width: 100px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+    cursor: pointer;
+    position: relative;
+}
+
+.volume-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #00ff41, #00cc33);
+    border-radius: 2px;
+    width: 70%;
+}
+
+/* Playlist */
+.playlist {
+    flex: 1;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 15px;
+    overflow-y: auto;
+}
+
+.playlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.playlist-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--accent-color);
+}
+
+.import-button {
+    background: var(--accent-color);
+    color: var(--primary-bg);
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+}
+
+.import-button:hover {
+    background: var(--accent-hover);
+    transform: translateY(-1px);
+}
+
+.import-button i {
+    font-size: 0.8rem;
+}
+
+.playlist-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-bottom: 5px;
+}
+
+.playlist-item:hover {
+    background: rgba(0, 255, 65, 0.1);
+}
+
+.playlist-item.active {
+    background: rgba(0, 255, 65, 0.2);
+    color: #00ff41;
+}
+
+.playlist-item-info {
+    flex: 1;
+}
+
+.playlist-item-title {
+    font-size: 0.9rem;
+    margin-bottom: 2px;
+}
+
+.playlist-item-artist {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.playlist-item-duration {
+    font-family: 'Ubuntu Mono', monospace;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.playlist-item.active .playlist-item-duration {
+    color: var(--primary-bg);
+}
+
+/* Drag and Drop Styling */
+.music-player.drag-over {
+    background: rgba(0, 255, 65, 0.1);
+    border: 2px dashed var(--accent-color);
+    position: relative;
+}
+
+.music-player.drag-over::after {
+    content: "Drop audio files here to import";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: var(--accent-color);
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    pointer-events: none;
+    z-index: 1000;
+}
